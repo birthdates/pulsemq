@@ -1,0 +1,14 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+pulsemq
+/data/
+/tmp/
+.elixir_ls/
+.DS_Store
+*.log
